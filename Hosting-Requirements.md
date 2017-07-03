@@ -5,7 +5,7 @@ The bots assume they are running under Ubuntu Server (or some variant thereof) w
 
 ## Required software
 - Redis (latest)
-- Tesseract (latest)
+- Tesseract >= 3.04
 
 Tesseract must be compiled from source as the Ubuntu packages are too old for the python integration. This is not a tremendously painful process, but it still must be done.
 
